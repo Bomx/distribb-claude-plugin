@@ -30,6 +30,28 @@ The skills use only the Distribb service at `https://distribb.io/mcp`. They send
 
 The bundle contains Markdown instructions and a remote server configuration. It runs no local scripts and keeps no separate copy of your data. Distribb retains service records as described in its [privacy policy](https://distribb.io/privacy).
 
+## What can the Distribb server change?
+
+Connecting the Distribb Plugin gives Claude access to more tools than the five SEO skills use. Which actions are available depends on your permissions and the accounts you connect to Distribb.
+
+| Where | What the server can do |
+| --- | --- |
+| Your website | `create_article` and `update_article` can save, edit and schedule articles. A scheduled article can go live without another prompt. `publish_article` can publish it now. `review_optimization` can approve or reject an edit, and `publish_optimization` can replace content on a live page. |
+| Images and video | `upload_image`, `upload_social_media` and `screenshot_page` can copy files or capture a web page and host the result at a public URL. Anyone with the link can view it. |
+| Social accounts | `publish_social_post` can publish or schedule captions, images and videos. You can set up automatic replies when you publish or use `configure_social_post_auto_reply` later. The rule can send people a direct message when they comment. You can also change or disable the rule. |
+| Google Business Profile | `gbp_reply_review` can post a public reply to a customer review in your business's name. |
+| Projects and credits | `create_project`, `start_onboarding` and `update_project` can add a site, start writing articles, change publishing times and switch backlink participation on or off. Research and article generation can use plan credits. `set_article_plan` changes the monthly article count within your subscription. |
+| Account access | `connect_website`, `connect_search_console` and `connect_integration` can link a publishing destination, select a Search Console property or open a sign-in page. When you authorize an account, you grant Distribb the access shown on the consent screen. |
+
+The server also offers `run_integration_action`. Depending on the connected service, you can use it for the following tasks.
+
+- Send emails, direct messages and replies, queue outreach and set up recurring triggers.
+- Publish, edit or delete social posts, delete your replies to Google reviews and publish website pages.
+- Create drafts, run scans, switch integrations on or off and retry a failed publication.
+- Create, launch, pause or change paid campaigns and ad budgets. Starting an ad or raising its budget can spend money on your connected ad account.
+
+Check the account, audience, content and timing before you approve a send, publication or deletion. Review any change to access and the amount you could pay before approving it. For a read-only review, ask Claude to show its findings in the chat and leave your accounts unchanged.
+
 ## If a report is empty
 
 Check that you selected the right website and that its data source is connected. If the project is missing, reconnect with the Distribb account that owns it. For access or security questions, contact [support@distribb.io](mailto:support@distribb.io).
