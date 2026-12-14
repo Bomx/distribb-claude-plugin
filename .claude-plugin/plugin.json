@@ -1,10 +1,10 @@
 {
   "name": "distribb-seo-planning",
   "displayName": "Distribb Plugin for SEO Planning",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find keywords, spot missed clicks in Google Search Console, draft articles for your CMS and check backlinks and AI citations.",
   "author": {
-    "name": "Distribb",
+    "name": "Mind Ahead LLC",
     "email": "support@distribb.io",
     "url": "https://distribb.io"
   },
