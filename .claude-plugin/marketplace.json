@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "distribb",
+      "name": "distribb-seo-planning",
       "source": "./",
       "category": "productivity"
     }

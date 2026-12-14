@@ -1,7 +1,7 @@
 {
-  "name": "distribb",
-  "displayName": "Distribb Plugin",
-  "version": "1.0.0",
+  "name": "distribb-seo-planning",
+  "displayName": "Distribb Plugin for SEO Planning",
+  "version": "1.0.1",
   "description": "Find keywords, spot missed clicks in Google Search Console, draft articles for your CMS and check backlinks and AI citations.",
   "author": {
     "name": "Distribb",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://distribb.io",
   "repository": "https://github.com/Bomx/distribb-claude-plugin",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://distribb.io/api-docs",
   "supportUrl": "https://distribb.io/help",
   "privacyPolicyUrl": "https://distribb.io/privacy",

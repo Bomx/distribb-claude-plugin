@@ -1,4 +1,4 @@
-# Distribb Plugin
+# Distribb Plugin for SEO Planning
 
 Which page should you update before you write another article? Ask Claude to check the queries bringing people to your site, compare them with the articles in Distribb, and draft a change for the page with the strongest opportunity.
 
@@ -9,7 +9,7 @@ Add the Distribb Plugin, open its connection settings and sign in to [Distribb](
 In Claude Code you can install directly from GitHub.
 
 ```text
-/plugin install distribb --marketplace Bomx/distribb-claude-plugin
+/plugin install distribb-seo-planning --marketplace Bomx/distribb-claude-plugin
 ```
 
 ## Try these requests
