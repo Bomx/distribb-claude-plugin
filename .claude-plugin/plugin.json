@@ -1,7 +1,7 @@
 {
   "name": "distribb-seo-planning",
-  "displayName": "SEO with Distribb",
-  "version": "1.0.4",
+  "displayName": "Distribb Plugin for SEO Planning",
+  "version": "1.0.3",
   "description": "Research SEO keywords and draft articles. Distribb can publish pages, send messages, delete social posts and change ad budgets.",
   "author": {
     "name": "Mind Ahead LLC",

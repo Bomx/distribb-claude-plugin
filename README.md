@@ -1,4 +1,4 @@
-# SEO with Distribb
+# Distribb Plugin for SEO Planning
 
 Which page should you update before you write another article? Ask Claude to check the queries bringing people to your site, compare them with the articles in Distribb, and draft a change for the page with the strongest opportunity.
 
