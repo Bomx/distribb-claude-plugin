@@ -1,0 +1,28 @@
+{
+  "name": "distribb",
+  "displayName": "Distribb Plugin",
+  "version": "1.0.0",
+  "description": "Find keywords, spot missed clicks in Google Search Console, draft articles for your CMS and check backlinks and AI citations.",
+  "author": {
+    "name": "Distribb",
+    "email": "support@distribb.io",
+    "url": "https://distribb.io"
+  },
+  "homepage": "https://distribb.io",
+  "repository": "https://github.com/Bomx/distribb-claude-plugin",
+  "icon": "./icon.png",
+  "documentationUrl": "https://distribb.io/api-docs",
+  "supportUrl": "https://distribb.io/help",
+  "privacyPolicyUrl": "https://distribb.io/privacy",
+  "termsOfServiceUrl": "https://distribb.io/terms",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword research",
+    "google search console",
+    "content planning",
+    "backlinks",
+    "ai visibility",
+    "publishing"
+  ]
+}
